@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for 2026-12-13-opencode-appearance-themes.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/proposed/feature/2026-12-13-opencode-appearance-themes.md
+/agent-note-opencode-compatible-appearance-settings-and-color-themes-for-dsh:
+  en: 2d3246dd0daabed5
+  zh: b16f3ef168a14dfa
+/agent-note-opencode-compatible-appearance-settings-and-color-themes-for-dsh/problem:
+  en: ef4bdc047d5164dc
+  zh: 70f8c867193c143d
+/agent-note-opencode-compatible-appearance-settings-and-color-themes-for-dsh/proposal:
+  en: 5874c2c91b7d09f7
+  zh: 989d966cc3daf51e
+/agent-note-opencode-compatible-appearance-settings-and-color-themes-for-dsh/settings-model-and-runtime:
+  en: 5c756e98611c95f7
+  zh: 151784c323c62fa2
+/agent-note-opencode-compatible-appearance-settings-and-color-themes-for-dsh/theme-catalog-and-vendoring:
+  en: cebe001675a17d5a
+  zh: bf664cd0bf2d5c71
+/agent-note-opencode-compatible-appearance-settings-and-color-themes-for-dsh/opencode-to-dsh-bridge:
+  en: 1b1cc4c4e992a727
+  zh: c78dd0da8311f2b5
+/agent-note-opencode-compatible-appearance-settings-and-color-themes-for-dsh/opencode-to-dsh-bridge/palette-seeds-to-dsh-static-scales:
+  en: 6e0988adeae046ae
+  zh: 2f54ba5af8251f25
+/agent-note-opencode-compatible-appearance-settings-and-color-themes-for-dsh/opencode-to-dsh-bridge/dsh-literal-alias-patches:
+  en: bdef9433d1283f6c
+  zh: 3ab7f1aa0e85832a
+/agent-note-opencode-compatible-appearance-settings-and-color-themes-for-dsh/opencode-to-dsh-bridge/opencode-overrides:
+  en: af2eaf0ba0b79067
+  zh: 462730d94d1bb15b
+/agent-note-opencode-compatible-appearance-settings-and-color-themes-for-dsh/opencode-to-dsh-bridge/default-identity-and-contrast:
+  en: 17be32e1b7bcf9ca
+  zh: 01e544daf9a91f3c
+/agent-note-opencode-compatible-appearance-settings-and-color-themes-for-dsh/first-paint-and-persistence:
+  en: 7e645df465ba908d
+  zh: 4425c7fe2119e04a
+/agent-note-opencode-compatible-appearance-settings-and-color-themes-for-dsh/appearance-settings-ui:
+  en: 343c7256eaae1d84
+  zh: 7f113568d2ebafb2
+/agent-note-opencode-compatible-appearance-settings-and-color-themes-for-dsh/custom-theme-import:
+  en: 39fd9208e1695f28
+  zh: a0cd0674ab75164e
+/agent-note-opencode-compatible-appearance-settings-and-color-themes-for-dsh/compatibility-and-migration:
+  en: 2998f859cfcf6f2f
+  zh: d86eecdf0553d939
+/agent-note-opencode-compatible-appearance-settings-and-color-themes-for-dsh/alternatives-considered:
+  en: 8b52ab7af96d0c3d
+  zh: 794f3206a2cace1f
+/agent-note-opencode-compatible-appearance-settings-and-color-themes-for-dsh/acceptance-criteria:
+  en: 943ec27ac03e877b
+  zh: bd46dbc0085e0836
+/agent-note-opencode-compatible-appearance-settings-and-color-themes-for-dsh/risks:
+  en: c87ca67f68f63203
+  zh: af81607f7fefba40
+/agent-note-opencode-compatible-appearance-settings-and-color-themes-for-dsh/delivery-stages:
+  en: 0a93dfa9bf6adbd1
+  zh: 9224e282b4d2e5c4
